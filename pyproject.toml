@@ -1,0 +1,15 @@
+[project]
+name = "share-reweighting"
+version = "0.2.0"
+description = "SHARE: Source-aware Hierarchical Allocation and REweighting for malicious traffic detection under source-correlated label noise."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
